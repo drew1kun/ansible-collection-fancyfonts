@@ -61,6 +61,3 @@ drew1kun | [e-mail](mailto:10493450+drew1kun@users.noreply.github.com)
 
 [terminus-git]: https://github.com/drew1kun/terminus_powerline_font_osx
 [powerline-git]: https://github.com/powerline/fonts
-=======
-# ansible-collection-fancyfonts
-Ansible Collection for installing my favourite fonts.
