@@ -1,0 +1,34 @@
+namespace: drew1kun
+name: fancyfonts
+version: 1.0.0
+authors:
+- drew1kun <10493450+drew1kun@users.noreply.github.com>
+readme: README.md
+tags:
+- font
+- fonts
+- nerdfonts
+- terminus
+- powerline
+- terminus_powerline
+- macos
+- mac
+- linux
+description: Ansible Collection for installing my favourite fonts.
+license_file: LICENSE
+dependencies: {}
+repository: https://github.com/drew1kun/ansible-collection-fancyfonts.git
+documentation: https://github.com/drew1kun/ansible-collection-fancyfonts/blob/main/README.md
+homepage: https://github.com/drew1kun/ansible-collection-fancyfonts
+issues: https://github.com/drew1kun/ansible-collection-fancyfonts/issues
+build_ignore:
+- .git
+- .ansible
+- ansible.cfg
+- .env
+- .env.*
+- .DS_Store
+- signatures
+- '*.tar.gz'
+- collections
+- '*.asc'
